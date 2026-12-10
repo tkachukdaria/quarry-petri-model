@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<pnml xmlns="http://www.pnml.org/version-2009/grammar/pnml">
+  <net id="Quarry" type="http://www.pnml.org/version-2009/grammar/ptnet">
+    <name><text>Quarry</text></name>
+    <page id="page1">
+    <place id="D"><name><text>Дробівка вільна</text></name><initialMarking><text>1</text></initialMarking><graphics><position x="840" y="555"/></graphics></place>
+    <place id="E1"><name><text>Екскаватор 1 вільний</text></name><initialMarking><text>1</text></initialMarking><graphics><position x="170" y="170"/></graphics></place>
+    <place id="QE1_20"><name><text>Біля екскаватора 1 (20 т)</text></name><initialMarking><text>1</text></initialMarking><graphics><position x="40" y="40"/></graphics></place>
+    <place id="L1_20"><name><text>Завантажена 1 (20 т)</text></name><initialMarking><text>0</text></initialMarking><graphics><position x="300" y="110"/></graphics></place>
+    <place id="QD1_20"><name><text>Біля дробівки 1 (20 т)</text></name><initialMarking><text>0</text></initialMarking><graphics><position x="560" y="110"/></graphics></place>
+    <place id="U1_20"><name><text>Розвантажена 1 (20 т)</text></name><initialMarking><text>0</text></initialMarking><graphics><position x="690" y="40"/></graphics></place>
+    <place id="QE1_50"><name><text>Біля екскаватора 1 (50 т)</text></name><initialMarking><text>1</text></initialMarking><graphics><position x="40" y="300"/></graphics></place>
+    <place id="L1_50"><name><text>Завантажена 1 (50 т)</text></name><initialMarking><text>0</text></initialMarking><graphics><position x="300" y="230"/></graphics></place>
+    <place id="QD1_50"><name><text>Біля дробівки 1 (50 т)</text></name><initialMarking><text>0</text></initialMarking><graphics><position x="560" y="230"/></graphics></place>
+    <place id="U1_50"><name><text>Розвантажена 1 (50 т)</text></name><initialMarking><text>0</text></initialMarking><graphics><position x="690" y="300"/></graphics></place>
+    <place id="E2"><name><text>Екскаватор 2 вільний</text></name><initialMarking><text>1</text></initialMarking><graphics><position x="170" y="520"/></graphics></place>
+    <place id="QE2_20"><name><text>Біля екскаватора 2 (20 т)</text></name><initialMarking><text>1</text></initialMarking><graphics><position x="40" y="390"/></graphics></place>
+    <place id="L2_20"><name><text>Завантажена 2 (20 т)</text></name><initialMarking><text>0</text></initialMarking><graphics><position x="300" y="460"/></graphics></place>
+    <place id="QD2_20"><name><text>Біля дробівки 2 (20 т)</text></name><initialMarking><text>0</text></initialMarking><graphics><position x="560" y="460"/></graphics></place>
+    <place id="U2_20"><name><text>Розвантажена 2 (20 т)</text></name><initialMarking><text>0</text></initialMarking><graphics><position x="690" y="390"/></graphics></place>
+    <place id="QE2_50"><name><text>Біля екскаватора 2 (50 т)</text></name><initialMarking><text>1</text></initialMarking><graphics><position x="40" y="650"/></graphics></place>
+    <place id="L2_50"><name><text>Завантажена 2 (50 т)</text></name><initialMarking><text>0</text></initialMarking><graphics><position x="300" y="580"/></graphics></place>
+    <place id="QD2_50"><name><text>Біля дробівки 2 (50 т)</text></name><initialMarking><text>0</text></initialMarking><graphics><position x="560" y="580"/></graphics></place>
+    <place id="U2_50"><name><text>Розвантажена 2 (50 т)</text></name><initialMarking><text>0</text></initialMarking><graphics><position x="690" y="650"/></graphics></place>
+    <place id="E3"><name><text>Екскаватор 3 вільний</text></name><initialMarking><text>1</text></initialMarking><graphics><position x="170" y="870"/></graphics></place>
+    <place id="QE3_20"><name><text>Біля екскаватора 3 (20 т)</text></name><initialMarking><text>1</text></initialMarking><graphics><position x="40" y="740"/></graphics></place>
+    <place id="L3_20"><name><text>Завантажена 3 (20 т)</text></name><initialMarking><text>0</text></initialMarking><graphics><position x="300" y="810"/></graphics></place>
+    <place id="QD3_20"><name><text>Біля дробівки 3 (20 т)</text></name><initialMarking><text>0</text></initialMarking><graphics><position x="560" y="810"/></graphics></place>
+    <place id="U3_20"><name><text>Розвантажена 3 (20 т)</text></name><initialMarking><text>0</text></initialMarking><graphics><position x="690" y="740"/></graphics></place>
+    <place id="QE3_50"><name><text>Біля екскаватора 3 (50 т)</text></name><initialMarking><text>1</text></initialMarking><graphics><position x="40" y="1000"/></graphics></place>
+    <place id="L3_50"><name><text>Завантажена 3 (50 т)</text></name><initialMarking><text>0</text></initialMarking><graphics><position x="300" y="930"/></graphics></place>
+    <place id="QD3_50"><name><text>Біля дробівки 3 (50 т)</text></name><initialMarking><text>0</text></initialMarking><graphics><position x="560" y="930"/></graphics></place>
+    <place id="U3_50"><name><text>Розвантажена 3 (50 т)</text></name><initialMarking><text>0</text></initialMarking><graphics><position x="690" y="1000"/></graphics></place>
+    <transition id="T_Load1_20"><name><text>Вантаження 1 (20 т)</text></name><toolspecific tool="PetriObjModel" version="2.8.1"><timeDelay>5.0</timeDelay><priority>0</priority><probability>1.0</probability><distribution>exp</distribution></toolspecific><graphics><position x="170" y="110"/></graphics></transition>
+    <transition id="T_Go1_20"><name><text>Переїзд 1 (20 т)</text></name><toolspecific tool="PetriObjModel" version="2.8.1"><timeDelay>2.5</timeDelay><priority>0</priority><probability>1.0</probability></toolspecific><graphics><position x="430" y="110"/></graphics></transition>
+    <transition id="T_Unload1_20"><name><text>Розвантаження 1 (20 т)</text></name><toolspecific tool="PetriObjModel" version="2.8.1"><timeDelay>5.0</timeDelay><priority>0</priority><probability>1.0</probability><distribution>exp</distribution></toolspecific><graphics><position x="690" y="110"/></graphics></transition>
+    <transition id="T_Back1_20"><name><text>Повернення 1 (20 т)</text></name><toolspecific tool="PetriObjModel" version="2.8.1"><timeDelay>1.5</timeDelay><priority>0</priority><probability>1.0</probability></toolspecific><graphics><position x="365" y="40"/></graphics></transition>
+    <transition id="T_Load1_50"><name><text>Вантаження 1 (50 т)</text></name><toolspecific tool="PetriObjModel" version="2.8.1"><timeDelay>10.0</timeDelay><priority>0</priority><probability>1.0</probability><distribution>exp</distribution></toolspecific><graphics><position x="170" y="230"/></graphics></transition>
+    <transition id="T_Go1_50"><name><text>Переїзд 1 (50 т)</text></name><toolspecific tool="PetriObjModel" version="2.8.1"><timeDelay>3.0</timeDelay><priority>0</priority><probability>1.0</probability></toolspecific><graphics><position x="430" y="230"/></graphics></transition>
+    <transition id="T_Unload1_50"><name><text>Розвантаження 1 (50 т)</text></name><toolspecific tool="PetriObjModel" version="2.8.1"><timeDelay>4.0</timeDelay><priority>1</priority><probability>1.0</probability><distribution>exp</distribution></toolspecific><graphics><position x="690" y="230"/></graphics></transition>
+    <transition id="T_Back1_50"><name><text>Повернення 1 (50 т)</text></name><toolspecific tool="PetriObjModel" version="2.8.1"><timeDelay>2.0</timeDelay><priority>0</priority><probability>1.0</probability></toolspecific><graphics><position x="365" y="300"/></graphics></transition>
+    <transition id="T_Load2_20"><name><text>Вантаження 2 (20 т)</text></name><toolspecific tool="PetriObjModel" version="2.8.1"><timeDelay>5.0</timeDelay><priority>0</priority><probability>1.0</probability><distribution>exp</distribution></toolspecific><graphics><position x="170" y="460"/></graphics></transition>
+    <transition id="T_Go2_20"><name><text>Переїзд 2 (20 т)</text></name><toolspecific tool="PetriObjModel" version="2.8.1"><timeDelay>2.5</timeDelay><priority>0</priority><probability>1.0</probability></toolspecific><graphics><position x="430" y="460"/></graphics></transition>
+    <transition id="T_Unload2_20"><name><text>Розвантаження 2 (20 т)</text></name><toolspecific tool="PetriObjModel" version="2.8.1"><timeDelay>5.0</timeDelay><priority>0</priority><probability>1.0</probability><distribution>exp</distribution></toolspecific><graphics><position x="690" y="460"/></graphics></transition>
+    <transition id="T_Back2_20"><name><text>Повернення 2 (20 т)</text></name><toolspecific tool="PetriObjModel" version="2.8.1"><timeDelay>1.5</timeDelay><priority>0</priority><probability>1.0</probability></toolspecific><graphics><position x="365" y="390"/></graphics></transition>
+    <transition id="T_Load2_50"><name><text>Вантаження 2 (50 т)</text></name><toolspecific tool="PetriObjModel" version="2.8.1"><timeDelay>10.0</timeDelay><priority>0</priority><probability>1.0</probability><distribution>exp</distribution></toolspecific><graphics><position x="170" y="580"/></graphics></transition>
+    <transition id="T_Go2_50"><name><text>Переїзд 2 (50 т)</text></name><toolspecific tool="PetriObjModel" version="2.8.1"><timeDelay>3.0</timeDelay><priority>0</priority><probability>1.0</probability></toolspecific><graphics><position x="430" y="580"/></graphics></transition>
+    <transition id="T_Unload2_50"><name><text>Розвантаження 2 (50 т)</text></name><toolspecific tool="PetriObjModel" version="2.8.1"><timeDelay>4.0</timeDelay><priority>1</priority><probability>1.0</probability><distribution>exp</distribution></toolspecific><graphics><position x="690" y="580"/></graphics></transition>
+    <transition id="T_Back2_50"><name><text>Повернення 2 (50 т)</text></name><toolspecific tool="PetriObjModel" version="2.8.1"><timeDelay>2.0</timeDelay><priority>0</priority><probability>1.0</probability></toolspecific><graphics><position x="365" y="650"/></graphics></transition>
+    <transition id="T_Load3_20"><name><text>Вантаження 3 (20 т)</text></name><toolspecific tool="PetriObjModel" version="2.8.1"><timeDelay>5.0</timeDelay><priority>0</priority><probability>1.0</probability><distribution>exp</distribution></toolspecific><graphics><position x="170" y="810"/></graphics></transition>
+    <transition id="T_Go3_20"><name><text>Переїзд 3 (20 т)</text></name><toolspecific tool="PetriObjModel" version="2.8.1"><timeDelay>2.5</timeDelay><priority>0</priority><probability>1.0</probability></toolspecific><graphics><position x="430" y="810"/></graphics></transition>
+    <transition id="T_Unload3_20"><name><text>Розвантаження 3 (20 т)</text></name><toolspecific tool="PetriObjModel" version="2.8.1"><timeDelay>5.0</timeDelay><priority>0</priority><probability>1.0</probability><distribution>exp</distribution></toolspecific><graphics><position x="690" y="810"/></graphics></transition>
+    <transition id="T_Back3_20"><name><text>Повернення 3 (20 т)</text></name><toolspecific tool="PetriObjModel" version="2.8.1"><timeDelay>1.5</timeDelay><priority>0</priority><probability>1.0</probability></toolspecific><graphics><position x="365" y="740"/></graphics></transition>
+    <transition id="T_Load3_50"><name><text>Вантаження 3 (50 т)</text></name><toolspecific tool="PetriObjModel" version="2.8.1"><timeDelay>10.0</timeDelay><priority>0</priority><probability>1.0</probability><distribution>exp</distribution></toolspecific><graphics><position x="170" y="930"/></graphics></transition>
+    <transition id="T_Go3_50"><name><text>Переїзд 3 (50 т)</text></name><toolspecific tool="PetriObjModel" version="2.8.1"><timeDelay>3.0</timeDelay><priority>0</priority><probability>1.0</probability></toolspecific><graphics><position x="430" y="930"/></graphics></transition>
+    <transition id="T_Unload3_50"><name><text>Розвантаження 3 (50 т)</text></name><toolspecific tool="PetriObjModel" version="2.8.1"><timeDelay>4.0</timeDelay><priority>1</priority><probability>1.0</probability><distribution>exp</distribution></toolspecific><graphics><position x="690" y="930"/></graphics></transition>
+    <transition id="T_Back3_50"><name><text>Повернення 3 (50 т)</text></name><toolspecific tool="PetriObjModel" version="2.8.1"><timeDelay>2.0</timeDelay><priority>0</priority><probability>1.0</probability></toolspecific><graphics><position x="365" y="1000"/></graphics></transition>
+    <arc id="a0" source="QE1_20" target="T_Load1_20"><inscription><text>1</text></inscription></arc>
+    <arc id="a1" source="E1" target="T_Load1_20"><inscription><text>1</text></inscription></arc>
+    <arc id="a2" source="T_Load1_20" target="E1"><inscription><text>1</text></inscription></arc>
+    <arc id="a3" source="T_Load1_20" target="L1_20"><inscription><text>1</text></inscription></arc>
+    <arc id="a4" source="L1_20" target="T_Go1_20"><inscription><text>1</text></inscription></arc>
+    <arc id="a5" source="T_Go1_20" target="QD1_20"><inscription><text>1</text></inscription></arc>
+    <arc id="a6" source="QD1_20" target="T_Unload1_20"><inscription><text>1</text></inscription></arc>
+    <arc id="a7" source="D" target="T_Unload1_20"><inscription><text>1</text></inscription></arc>
+    <arc id="a8" source="T_Unload1_20" target="D"><inscription><text>1</text></inscription></arc>
+    <arc id="a9" source="T_Unload1_20" target="U1_20"><inscription><text>1</text></inscription></arc>
+    <arc id="a10" source="U1_20" target="T_Back1_20"><inscription><text>1</text></inscription></arc>
+    <arc id="a11" source="T_Back1_20" target="QE1_20"><inscription><text>1</text></inscription></arc>
+    <arc id="a12" source="QE1_50" target="T_Load1_50"><inscription><text>1</text></inscription></arc>
+    <arc id="a13" source="E1" target="T_Load1_50"><inscription><text>1</text></inscription></arc>
+    <arc id="a14" source="T_Load1_50" target="E1"><inscription><text>1</text></inscription></arc>
+    <arc id="a15" source="T_Load1_50" target="L1_50"><inscription><text>1</text></inscription></arc>
+    <arc id="a16" source="L1_50" target="T_Go1_50"><inscription><text>1</text></inscription></arc>
+    <arc id="a17" source="T_Go1_50" target="QD1_50"><inscription><text>1</text></inscription></arc>
+    <arc id="a18" source="QD1_50" target="T_Unload1_50"><inscription><text>1</text></inscription></arc>
+    <arc id="a19" source="D" target="T_Unload1_50"><inscription><text>1</text></inscription></arc>
+    <arc id="a20" source="T_Unload1_50" target="D"><inscription><text>1</text></inscription></arc>
+    <arc id="a21" source="T_Unload1_50" target="U1_50"><inscription><text>1</text></inscription></arc>
+    <arc id="a22" source="U1_50" target="T_Back1_50"><inscription><text>1</text></inscription></arc>
+    <arc id="a23" source="T_Back1_50" target="QE1_50"><inscription><text>1</text></inscription></arc>
+    <arc id="a24" source="QE2_20" target="T_Load2_20"><inscription><text>1</text></inscription></arc>
+    <arc id="a25" source="E2" target="T_Load2_20"><inscription><text>1</text></inscription></arc>
+    <arc id="a26" source="T_Load2_20" target="E2"><inscription><text>1</text></inscription></arc>
+    <arc id="a27" source="T_Load2_20" target="L2_20"><inscription><text>1</text></inscription></arc>
+    <arc id="a28" source="L2_20" target="T_Go2_20"><inscription><text>1</text></inscription></arc>
+    <arc id="a29" source="T_Go2_20" target="QD2_20"><inscription><text>1</text></inscription></arc>
+    <arc id="a30" source="QD2_20" target="T_Unload2_20"><inscription><text>1</text></inscription></arc>
+    <arc id="a31" source="D" target="T_Unload2_20"><inscription><text>1</text></inscription></arc>
+    <arc id="a32" source="T_Unload2_20" target="D"><inscription><text>1</text></inscription></arc>
+    <arc id="a33" source="T_Unload2_20" target="U2_20"><inscription><text>1</text></inscription></arc>
+    <arc id="a34" source="U2_20" target="T_Back2_20"><inscription><text>1</text></inscription></arc>
+    <arc id="a35" source="T_Back2_20" target="QE2_20"><inscription><text>1</text></inscription></arc>
+    <arc id="a36" source="QE2_50" target="T_Load2_50"><inscription><text>1</text></inscription></arc>
+    <arc id="a37" source="E2" target="T_Load2_50"><inscription><text>1</text></inscription></arc>
+    <arc id="a38" source="T_Load2_50" target="E2"><inscription><text>1</text></inscription></arc>
+    <arc id="a39" source="T_Load2_50" target="L2_50"><inscription><text>1</text></inscription></arc>
+    <arc id="a40" source="L2_50" target="T_Go2_50"><inscription><text>1</text></inscription></arc>
+    <arc id="a41" source="T_Go2_50" target="QD2_50"><inscription><text>1</text></inscription></arc>
+    <arc id="a42" source="QD2_50" target="T_Unload2_50"><inscription><text>1</text></inscription></arc>
+    <arc id="a43" source="D" target="T_Unload2_50"><inscription><text>1</text></inscription></arc>
+    <arc id="a44" source="T_Unload2_50" target="D"><inscription><text>1</text></inscription></arc>
+    <arc id="a45" source="T_Unload2_50" target="U2_50"><inscription><text>1</text></inscription></arc>
+    <arc id="a46" source="U2_50" target="T_Back2_50"><inscription><text>1</text></inscription></arc>
+    <arc id="a47" source="T_Back2_50" target="QE2_50"><inscription><text>1</text></inscription></arc>
+    <arc id="a48" source="QE3_20" target="T_Load3_20"><inscription><text>1</text></inscription></arc>
+    <arc id="a49" source="E3" target="T_Load3_20"><inscription><text>1</text></inscription></arc>
+    <arc id="a50" source="T_Load3_20" target="E3"><inscription><text>1</text></inscription></arc>
+    <arc id="a51" source="T_Load3_20" target="L3_20"><inscription><text>1</text></inscription></arc>
+    <arc id="a52" source="L3_20" target="T_Go3_20"><inscription><text>1</text></inscription></arc>
+    <arc id="a53" source="T_Go3_20" target="QD3_20"><inscription><text>1</text></inscription></arc>
+    <arc id="a54" source="QD3_20" target="T_Unload3_20"><inscription><text>1</text></inscription></arc>
+    <arc id="a55" source="D" target="T_Unload3_20"><inscription><text>1</text></inscription></arc>
+    <arc id="a56" source="T_Unload3_20" target="D"><inscription><text>1</text></inscription></arc>
+    <arc id="a57" source="T_Unload3_20" target="U3_20"><inscription><text>1</text></inscription></arc>
+    <arc id="a58" source="U3_20" target="T_Back3_20"><inscription><text>1</text></inscription></arc>
+    <arc id="a59" source="T_Back3_20" target="QE3_20"><inscription><text>1</text></inscription></arc>
+    <arc id="a60" source="QE3_50" target="T_Load3_50"><inscription><text>1</text></inscription></arc>
+    <arc id="a61" source="E3" target="T_Load3_50"><inscription><text>1</text></inscription></arc>
+    <arc id="a62" source="T_Load3_50" target="E3"><inscription><text>1</text></inscription></arc>
+    <arc id="a63" source="T_Load3_50" target="L3_50"><inscription><text>1</text></inscription></arc>
+    <arc id="a64" source="L3_50" target="T_Go3_50"><inscription><text>1</text></inscription></arc>
+    <arc id="a65" source="T_Go3_50" target="QD3_50"><inscription><text>1</text></inscription></arc>
+    <arc id="a66" source="QD3_50" target="T_Unload3_50"><inscription><text>1</text></inscription></arc>
+    <arc id="a67" source="D" target="T_Unload3_50"><inscription><text>1</text></inscription></arc>
+    <arc id="a68" source="T_Unload3_50" target="D"><inscription><text>1</text></inscription></arc>
+    <arc id="a69" source="T_Unload3_50" target="U3_50"><inscription><text>1</text></inscription></arc>
+    <arc id="a70" source="U3_50" target="T_Back3_50"><inscription><text>1</text></inscription></arc>
+    <arc id="a71" source="T_Back3_50" target="QE3_50"><inscription><text>1</text></inscription></arc>
+    </page>
+  </net>
+</pnml>
